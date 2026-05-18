@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+venv/
+.venv
+qlib_factor_platform.egg-info/
+qlib_factor_platform/cache/*.pkl
+qlib_factor_platform/cache/models/
+.idea/
+.claude/
+CLAUDE.md

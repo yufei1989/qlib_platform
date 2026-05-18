@@ -1,0 +1,67 @@
+# 核心框架
+pyqlib
+streamlit>=1.28.0
+pydantic-settings>=2.0.0
+
+# 强化学习环境（替代已弃用的gym）
+gymnasium>=0.28.0
+gym>=0.26.0; python_version < "3.9"  # 仅在旧版本Python中保留gym兼容性
+
+# 数据处理
+pandas>=1.5.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 数据源
+akshare>=1.11.0
+yfinance>=0.2.0
+
+# 可视化
+plotly>=5.18.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 机器学习
+scikit-learn>=1.3.0
+lightgbm>=4.0.0
+xgboost>=1.7.0
+
+# 技术指标
+TA-Lib>=0.4.28
+
+# 数据存储
+pyarrow>=12.0.0
+h5py>=3.9.0
+
+# 工具库
+tqdm>=4.66.0
+python-dateutil>=2.8.2
+pyyaml>=6.0
+
+# Web相关
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# 数学和统计
+statsmodels>=0.14.0
+
+# 缓存
+joblib>=1.3.0
+
+# 配置管理 - 指定兼容版本
+pydantic>=2.0.0,<3.0.0
+pydantic-settings>=2.0.0,<3.0.0
+
+# 并发处理
+multiprocessing-logging>=0.3.4
+
+# QLib额外依赖
+mlflow>=2.0.0
+fire>=0.5.0
+hyperopt>=0.2.7
+tables>=3.8.0
+
+# 开发工具（可选）
+# pytest>=7.4.0
+# black>=23.9.0
+# flake8>=6.1.0
